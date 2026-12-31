@@ -1,8 +1,12 @@
+
 {
   "name": "target-gate-2028",
   "version": "1.0.0",
   "description": "Target GATE 2028 student challenge website",
   "main": "server.js",
+  "engines": {
+    "node": "22.x"
+  },
   "scripts": {
     "start": "node server.js",
     "dev": "nodemon server.js"
